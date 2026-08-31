@@ -6,6 +6,10 @@ PulseFit features a full-width hero over a dark workout backdrop with a floating
 
 ---
 
+## 📸 Screenshot
+
+![Homepage Preview](screenshot.png)
+
 ## Design System
 
 | Token | Value | Usage |
